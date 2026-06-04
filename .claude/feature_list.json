@@ -28,7 +28,7 @@
       "title": "Paleta trust-grade de componentes generables por el agente",
       "description": "Componentes acotados con afordances de confianza horneadas: <SealResult> (determinístico), <InferenceCard>, <ReformulationPath>, <ComparisonView>, <ProvenanceTrail>. El agente compone SOLO desde esta paleta; no existe affordance de 'palabra final'. Arquitectónica: define cómo se renderiza toda salida AI. Ver north-star §5.",
       "execution_mode": "sdd",
-      "status": "pending",
+      "status": "done",
       "spec": null,
       "depends_on": ["inference-type"],
       "estimated_scope": { "files": 8, "lines": 480 }
@@ -68,7 +68,7 @@
       "title": "Render de octágonos desde <SealResult>",
       "description": "Cablea el resultado del reg-engine al componente determinístico <SealResult> de la paleta. UI local, sin lógica regulatoria, sin hedge.",
       "execution_mode": "inline",
-      "status": "pending",
+      "status": "done",
       "spec": null,
       "depends_on": ["reg-engine-ops-nom051", "trust-grade-ui-palette"],
       "estimated_scope": { "files": 2, "lines": 90 }
@@ -92,6 +92,16 @@
       "spec": null,
       "depends_on": ["reg-engine-ops-nom051", "deformulation-engine"],
       "estimated_scope": { "files": 8, "lines": 600 }
+    },
+    {
+      "id": "workbench-ui",
+      "title": "Workbench agéntico — UI completa v1",
+      "description": "Página workbench: dock de input (tabla nutricional + norma + presets), loop a la vista en streaming, composición de la paleta trust-grade (sellos + fórmula candidata + caminos), steering en lenguaje natural, validación humana de alto riesgo (modal al adoptar). Orquestación lib/agent/* (sellos reales + inferencias demo) y API /api/analyze. Sistema de diseño 'dos velocidades'. AI real (Claude) pendiente: hoy demo-backed.",
+      "execution_mode": "sdd",
+      "status": "done",
+      "spec": null,
+      "depends_on": ["trust-grade-ui-palette", "reg-engine-ops-nom051", "inference-type", "nutrition-schema"],
+      "estimated_scope": { "files": 16, "lines": 1100 }
     },
     {
       "id": "output-disclaimer-guard",

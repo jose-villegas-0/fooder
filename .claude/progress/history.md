@@ -25,6 +25,8 @@ Formato: `YYYY-MM-DD HH:MM · <agente> · <task-id>: <transición / acción>`
 2026-06-04 · leader · reg-engine-ops-nom051: gates Fase 2/3 colapsados por pedido de velocidad (demo); artefactos SDD igual escritos.
 2026-06-04 · implementer · reg-engine-ops-nom051: evaluateSeals + umbrales provisionales. tsc limpio, vitest 17/17. done.
 2026-06-04 · reviewer · reg-engine-ops-nom051: PASS (aislamiento OK, bordes de umbral, provisional declarado).
+2026-06-04 · humano · /goal: construir toda la UI completa, primera versión, sin preguntar hasta tenerla.
+2026-06-04 · implementer · trust-grade-ui-palette + seal-badge-ui + workbench-ui: UI completa v1. Paleta + página workbench + orquestación lib/agent/* + API. tsc limpio, vitest 17/17, next build ✓. AI real pendiente (demo-backed).
 
 <!-- ej:
 2026-06-04 10:12 · leader · reg-engine-ops-nom051: pending → proposal_ready

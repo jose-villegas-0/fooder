@@ -10,7 +10,9 @@
   Repo bajo git, remoto github.com/jose-villegas-0/fooder, branch main (commit ac1f430).
 - **Qué falta para terminar la tarea**: nada — done.
 - **Decisiones tomadas que NO están aún en un archivo**: ninguna (todo en specs/history).
-- **Próximo paso concreto al retomar**: arrancar `trust-grade-ui-palette` (sdd, con
-  paradas de aprobación). Es el siguiente paso obligado (seal-badge-ui depende de él).
-  Recordatorio: umbrales del reg-engine son PROVISIONALES de demo, a validar luego.
-  Si se tocan features AI, crear `.env.local` con ANTHROPIC_API_KEY.
+- **Próximo paso concreto al retomar**: la UI completa v1 ya está (workbench-ui done).
+  Mejoras siguientes: (1) AI real con Claude en lib/agent/orchestrate.ts (hay SEAM
+  marcado, reemplazar demoCandidate/demoPaths por tool-use validado con Zod);
+  (2) label-ocr-ingest (pegar foto); (3) umbrales regulatorios reales por norma.
+  Correr `pnpm dev` → http://localhost:3000. Si se toca AI real, crear .env.local
+  con ANTHROPIC_API_KEY.
