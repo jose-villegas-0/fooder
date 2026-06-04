@@ -15,6 +15,10 @@ Formato: `YYYY-MM-DD HH:MM · <agente> · <task-id>: <transición / acción>`
 2026-06-04 · implementer · bootstrap-scaffold: 12/12 tareas. Next 16.2.7, tsc limpio, vitest 5/5, next build ✓, init.sh código 0.
 2026-06-04 · reviewer · bootstrap-scaffold: PASS. Auto-mejora: grep de aislamiento reg-engine ahora import-aware (evita falso positivo con comentarios).
 2026-06-04 · leader · bootstrap-scaffold: in_progress → done. ✅ Harness operativo.
+2026-06-04 · setup · git init + commit inicial (ac1f430) y push a github.com/jose-villegas-0/fooder (main).
+2026-06-04 · implementer · inference-type (inline): Inference<T> + Zod (isFinal:false, provenance obligatoria). done.
+2026-06-04 · implementer · nutrition-schema (inline): nutritionTableSchema por 100g/100ml. done.
+2026-06-04 · reviewer · inference-type + nutrition-schema: PASS. tsc limpio, 11/11 tests. Auto-mejora: grep isFinal:true ahora excluye *.test.*.
 
 <!-- ej:
 2026-06-04 10:12 · leader · reg-engine-ops-nom051: pending → proposal_ready

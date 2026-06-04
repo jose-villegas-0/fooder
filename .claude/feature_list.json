@@ -18,7 +18,7 @@
       "title": "Tipo Inference<T> { value, confidence, provenance, isFinal:false }",
       "description": "Define el envoltorio reliability-first para toda salida AI, con su Zod schema. Cross-cutting; base de la paleta trust-grade y de todo motor AI.",
       "execution_mode": "inline",
-      "status": "pending",
+      "status": "done",
       "spec": null,
       "depends_on": ["bootstrap-scaffold"],
       "estimated_scope": { "files": 2, "lines": 60 }
@@ -38,7 +38,7 @@
       "title": "Zod schema de tabla nutricional (por 100g/100ml)",
       "description": "Schema tipado de la tabla nutricional normalizada que consume el reg-engine.",
       "execution_mode": "inline",
-      "status": "pending",
+      "status": "done",
       "spec": null,
       "depends_on": ["bootstrap-scaffold"],
       "estimated_scope": { "files": 2, "lines": 80 }

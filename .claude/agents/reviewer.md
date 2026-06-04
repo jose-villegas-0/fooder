@@ -18,7 +18,9 @@ inline/delegate validás contra el brief + invariantes, sin requirements formale
      El grep simple de "lib/ai" da falsos positivos con los comentarios que
      documentan la regla; la verdad la dice `tests/architecture.test.ts`.
    - Toda salida AI es `Inference<T>` con confidence + provenance;
-     `isFinal: true` no aparece.
+     `isFinal: true` no aparece en código de PRODUCCIÓN. Excluir tests (que
+     legítimamente asertan su rechazo):
+     `grep -REn "isFinal:\s*true" lib app components --include="*.ts" --include="*.tsx" | grep -v "\.test\."`.
    - Toda salida AI se renderiza con un componente de la paleta trust-grade,
      no como salida libre.
    - Sin strings prohibidos:

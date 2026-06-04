@@ -6,8 +6,8 @@
 - **Task id en curso**: — (ninguna; bootstrap-scaffold cerrada `done`)
 - **Estado / paso exacto**: scaffold completo, init.sh código 0, harness operativo.
 - **Casilla de tasks.md en la que iba**: 12/12 [x] en bootstrap-scaffold.
-- **Archivos tocados (sin commitear / a medias)**: ninguno a medias; el repo aún no
-  está bajo git (no se inicializó). Considerar `git init` + primer commit del scaffold.
+- **Archivos tocados (sin commitear / a medias)**: ninguno; working tree limpio.
+  Repo bajo git, remoto github.com/jose-villegas-0/fooder, branch main (commit ac1f430).
 - **Qué falta para terminar la tarea**: nada — done.
 - **Decisiones tomadas que NO están aún en un archivo**: ninguna (todo en specs/history).
 - **Próximo paso concreto al retomar**: elegir próxima tarea elegible — `inference-type`
