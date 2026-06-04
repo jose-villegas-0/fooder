@@ -1,0 +1,107 @@
+{
+  "project": "Fooder — copiloto de (de)formulación LATAM",
+  "version": "0.1.0",
+  "review_thresholds": { "max_lines": 400, "max_files": 5 },
+  "tasks": [
+    {
+      "id": "bootstrap-scaffold",
+      "title": "Scaffold Next.js 15 + TS strict + Vitest + reg-engine skeleton",
+      "description": "Inicializa el repo: Next.js App Router, TS strict, Biome, Vitest, Playwright, Drizzle, carpeta lib/reg-engine vacía con su primer test placeholder, .env.local.example con ANTHROPIC_API_KEY. corepack enable para pnpm.",
+      "execution_mode": "sdd",
+      "status": "done",
+      "spec": "specs/bootstrap-scaffold/",
+      "depends_on": [],
+      "estimated_scope": { "files": 15, "lines": 600 }
+    },
+    {
+      "id": "inference-type",
+      "title": "Tipo Inference<T> { value, confidence, provenance, isFinal:false }",
+      "description": "Define el envoltorio reliability-first para toda salida AI, con su Zod schema. Cross-cutting; base de la paleta trust-grade y de todo motor AI.",
+      "execution_mode": "inline",
+      "status": "pending",
+      "spec": null,
+      "depends_on": ["bootstrap-scaffold"],
+      "estimated_scope": { "files": 2, "lines": 60 }
+    },
+    {
+      "id": "trust-grade-ui-palette",
+      "title": "Paleta trust-grade de componentes generables por el agente",
+      "description": "Componentes acotados con afordances de confianza horneadas: <SealResult> (determinístico), <InferenceCard>, <ReformulationPath>, <ComparisonView>, <ProvenanceTrail>. El agente compone SOLO desde esta paleta; no existe affordance de 'palabra final'. Arquitectónica: define cómo se renderiza toda salida AI. Ver north-star §5.",
+      "execution_mode": "sdd",
+      "status": "pending",
+      "spec": null,
+      "depends_on": ["inference-type"],
+      "estimated_scope": { "files": 8, "lines": 480 }
+    },
+    {
+      "id": "nutrition-schema",
+      "title": "Zod schema de tabla nutricional (por 100g/100ml)",
+      "description": "Schema tipado de la tabla nutricional normalizada que consume el reg-engine.",
+      "execution_mode": "inline",
+      "status": "pending",
+      "spec": null,
+      "depends_on": ["bootstrap-scaffold"],
+      "estimated_scope": { "files": 2, "lines": 80 }
+    },
+    {
+      "id": "reg-engine-ops-nom051",
+      "title": "Motor determinístico de sellos: perfil OPS + NOM-051 + Ley 2120",
+      "description": "Calcula qué octágonos ('ALTO EN azúcar/sodio/grasas sat./calorías') dispara un producto según la norma del país. Pura lógica, sin LLM. Tests de tabla exhaustivos contra casos de referencia de cada norma.",
+      "execution_mode": "sdd",
+      "status": "pending",
+      "spec": null,
+      "depends_on": ["nutrition-schema"],
+      "estimated_scope": { "files": 6, "lines": 450 }
+    },
+    {
+      "id": "label-ocr-ingest",
+      "title": "Pipeline de ingesta: foto de etiqueta → tabla nutricional estructurada",
+      "description": "Usa Claude visión para leer la etiqueta y poblar el nutrition-schema. Salida como Inference<NutritionTable> con confianza y procedencia por campo, renderizada en <InferenceCard>.",
+      "execution_mode": "delegate",
+      "status": "pending",
+      "spec": null,
+      "depends_on": ["nutrition-schema", "inference-type", "trust-grade-ui-palette"],
+      "estimated_scope": { "files": 4, "lines": 280 }
+    },
+    {
+      "id": "seal-badge-ui",
+      "title": "Render de octágonos desde <SealResult>",
+      "description": "Cablea el resultado del reg-engine al componente determinístico <SealResult> de la paleta. UI local, sin lógica regulatoria, sin hedge.",
+      "execution_mode": "inline",
+      "status": "pending",
+      "spec": null,
+      "depends_on": ["reg-engine-ops-nom051", "trust-grade-ui-palette"],
+      "estimated_scope": { "files": 2, "lines": 90 }
+    },
+    {
+      "id": "deformulation-engine",
+      "title": "Motor de deformulación: tabla nutricional → fórmula candidata de partida",
+      "description": "Razonamiento AI que infiere una fórmula de partida plausible. Ambiguo y de riesgo alto: requiere spec, criterios de confianza y procedencia explícita por inferencia, render en <InferenceCard>. Frena para validación humana solo al adoptar la fórmula (north-star §6).",
+      "execution_mode": "sdd",
+      "status": "pending",
+      "spec": null,
+      "depends_on": ["nutrition-schema", "inference-type", "trust-grade-ui-palette"],
+      "estimated_scope": { "files": 7, "lines": 520 }
+    },
+    {
+      "id": "reformulation-paths",
+      "title": "Sugerencia de caminos de reformulación para bajar sellos",
+      "description": "Dado un producto y sus sellos, proponer cambios que los reduzcan sin romper costo ni organoléptico. Cierra el loop del v1. Render en <ReformulationPath>. SDD completo.",
+      "execution_mode": "sdd",
+      "status": "pending",
+      "spec": null,
+      "depends_on": ["reg-engine-ops-nom051", "deformulation-engine"],
+      "estimated_scope": { "files": 8, "lines": 600 }
+    },
+    {
+      "id": "output-disclaimer-guard",
+      "title": "Guard global: ninguna salida emite 'palabra final'",
+      "description": "Capa que verifica que toda salida al usuario provenga de la paleta trust-grade y bloquea strings prohibidos. Toca varios puntos de salida.",
+      "execution_mode": "delegate",
+      "status": "pending",
+      "spec": null,
+      "depends_on": ["inference-type", "trust-grade-ui-palette"],
+      "estimated_scope": { "files": 4, "lines": 150 }
+    }
+  ]
+}

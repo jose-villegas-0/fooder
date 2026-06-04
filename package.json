@@ -1,0 +1,35 @@
+{
+  "name": "fooder",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Copiloto de (de)formulación regulatoria para LATAM",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "vitest",
+    "typecheck": "tsc --noEmit",
+    "lint": "biome check .",
+    "e2e": "playwright test"
+  },
+  "dependencies": {
+    "next": "^16.2.7",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@anthropic-ai/sdk": "^0.100.1",
+    "@biomejs/biome": "^2.4.16",
+    "@playwright/test": "^1.60.0",
+    "@types/node": "^25.9.1",
+    "@types/react": "^19.2.16",
+    "@types/react-dom": "^19.2.3",
+    "drizzle-kit": "^0.31.10",
+    "drizzle-orm": "^0.45.2",
+    "postgres": "^3.4.9",
+    "typescript": "^6.0.3",
+    "vitest": "^4.1.8"
+  }
+}
