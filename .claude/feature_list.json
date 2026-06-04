@@ -48,8 +48,8 @@
       "title": "Motor determinístico de sellos: perfil OPS + NOM-051 + Ley 2120",
       "description": "Calcula qué octágonos ('ALTO EN azúcar/sodio/grasas sat./calorías') dispara un producto según la norma del país. Pura lógica, sin LLM. Tests de tabla exhaustivos contra casos de referencia de cada norma.",
       "execution_mode": "sdd",
-      "status": "pending",
-      "spec": null,
+      "status": "done",
+      "spec": "specs/reg-engine-ops-nom051/",
       "depends_on": ["nutrition-schema"],
       "estimated_scope": { "files": 6, "lines": 450 }
     },

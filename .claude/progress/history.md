@@ -19,6 +19,12 @@ Formato: `YYYY-MM-DD HH:MM · <agente> · <task-id>: <transición / acción>`
 2026-06-04 · implementer · inference-type (inline): Inference<T> + Zod (isFinal:false, provenance obligatoria). done.
 2026-06-04 · implementer · nutrition-schema (inline): nutritionTableSchema por 100g/100ml. done.
 2026-06-04 · reviewer · inference-type + nutrition-schema: PASS. tsc limpio, 11/11 tests. Auto-mejora: grep isFinal:true ahora excluye *.test.*.
+2026-06-04 · spec_author · reg-engine-ops-nom051: proposal.md generado (Fase 1).
+2026-06-04 · leader · reg-engine-ops-nom051: pending → proposal_ready. PARADA por aprobación humana (+ decisión de fuente de umbrales).
+2026-06-04 · humano · reg-engine-ops-nom051: proposal aprobado; decisión umbrales = "lo más fácil para la demo, detalle después" (provisionales).
+2026-06-04 · leader · reg-engine-ops-nom051: gates Fase 2/3 colapsados por pedido de velocidad (demo); artefactos SDD igual escritos.
+2026-06-04 · implementer · reg-engine-ops-nom051: evaluateSeals + umbrales provisionales. tsc limpio, vitest 17/17. done.
+2026-06-04 · reviewer · reg-engine-ops-nom051: PASS (aislamiento OK, bordes de umbral, provisional declarado).
 
 <!-- ej:
 2026-06-04 10:12 · leader · reg-engine-ops-nom051: pending → proposal_ready

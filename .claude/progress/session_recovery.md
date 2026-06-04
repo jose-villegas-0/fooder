@@ -10,6 +10,7 @@
   Repo bajo git, remoto github.com/jose-villegas-0/fooder, branch main (commit ac1f430).
 - **Qué falta para terminar la tarea**: nada — done.
 - **Decisiones tomadas que NO están aún en un archivo**: ninguna (todo en specs/history).
-- **Próximo paso concreto al retomar**: elegir próxima tarea elegible — `inference-type`
-  (inline) o `nutrition-schema` (inline). Antes, el usuario debe crear `.env.local`
-  desde `.env.local.example` y poner su ANTHROPIC_API_KEY si va a tocar features AI.
+- **Próximo paso concreto al retomar**: arrancar `trust-grade-ui-palette` (sdd, con
+  paradas de aprobación). Es el siguiente paso obligado (seal-badge-ui depende de él).
+  Recordatorio: umbrales del reg-engine son PROVISIONALES de demo, a validar luego.
+  Si se tocan features AI, crear `.env.local` con ANTHROPIC_API_KEY.
